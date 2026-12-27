@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main()
+{
+    int a, b, sum;
+
+    printf("===== C CALCULATOR =====\n");
+
+    printf("Enter first number: ");
+    scanf("%d", &a);
+
+    printf("Enter second number: ");
+    scanf("%d", &b);
+
+    sum = a + b;
+
+    printf("Addition = %d\n", sum);
+
+    return 0;
+}
