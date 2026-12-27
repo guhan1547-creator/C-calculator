@@ -12,9 +12,9 @@ int main()
     printf("Enter second number: ");
     scanf("%d", &b);
 
-    sum = a + b;
-
-    printf("Addition = %d\n", sum);
+   
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
 
     return 0;
 }
